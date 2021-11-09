@@ -1,0 +1,1 @@
+Omnia Homes makes property investment easier in Melbourne. We are one of the most trusted names when it comes to providing top-quality [**Property Investment Melbourne**](https://www.omniahomes.com.au/) and the surrounding areas. Contact us today!
