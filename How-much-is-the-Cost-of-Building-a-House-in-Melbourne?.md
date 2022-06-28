@@ -1,0 +1,1 @@
+The [**Cost of Building a House in Melbourne**](https://www.tumblr.com/blog/view/omniahomes/688184439146233856?source=share) will depend on the amount of work necessary, the layout of your land, and the type of house you select.
