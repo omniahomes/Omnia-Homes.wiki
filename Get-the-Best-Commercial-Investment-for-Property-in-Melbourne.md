@@ -1,0 +1,1 @@
+The best commercial property investment. But, where to get the best commercial property investments? In Melbourne, there might be a lot of people who are looking for options like [**Best Melbourne Suburbs to Buy Investment Property**](https://omniahomes.blogspot.com/2022/06/get-best-commercial-investment-for.html).
